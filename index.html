@@ -319,7 +319,7 @@ function tapJar(){
   for(let i=0;i<14;i++) spark(V((Math.random()-.5)*1.4, Math.random()*1.6-.8, 1));
   if(++taps < 3) return panel('She’s waking up', taps === 1 ? 'Two more.' : 'One more.', 'Tap the jar', tapJar);
   stage = 'out'; panel('There she is', 'Follow her to the garden.');
-  setTimeout(() => { stage = 'garden'; $('#title').textContent = 'The Fairy Garden'; panel(`${N} flowers`, 'Each one is holding something for you. Tap a bud.', 'Open a flower', nextFlower); }, 1500);
+  setTimeout(() => { stage = 'garden'; $('#title').textContent = 'Happy New Year'; panel(`${N} flowers`, 'Each one is holding something for you. Tap a bud.', 'Open a flower', nextFlower); }, 1500);
 }
 const nextFlower = () => bloom(flowers.map((_,i) => i).find(i => !seen.has(i)));
 function bloom(i){
